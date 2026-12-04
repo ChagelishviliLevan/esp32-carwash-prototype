@@ -2,6 +2,8 @@
 
 A university prototype by Levan Chagelishvili and Davit Saldadze. An ESP32 monitors a coin acceptor and sends credit and start signals to an existing self-service car wash controller. This repository includes the Arduino Wi-Fi bench firmware, the KiCad controller design, and the original bench recordings. [Project retrospective on LinkedIn](https://lnkd.in/p/dWkr-9sB)
 
+![3D render of the ESP32 CarWash controller PCB](https://github.com/user-attachments/assets/817cb552-fe59-497a-8d57-068de88a3654)
+
 ## Demo videos
 
 ### Coin acceptor and controller bench test
